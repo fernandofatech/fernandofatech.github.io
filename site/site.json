@@ -3,7 +3,7 @@
   "short": "PU2TQF Projetos",
   "home_label": "Página inicial dos projetos de rádio de PU2TQF",
   "description": "Firmwares abertos para rádios portáteis, hotspots digitais e sites de radioescuta de Fernando Moretes, PU2TQF. Tudo grátis, aberto e em português, inglês e espanhol.",
-  "url": "https://fernandofatech.github.io/",
+  "url": "https://firmware.moretes.com/",
   "repo": "fernandofatech/fernandofatech.github.io",
   "accent": "#4da3ff",
   "accent2": "#8b5cf6",
@@ -46,11 +46,11 @@
   "projects": [
     {
       "name": "UV-5R Mini Hacked Edition",
-      "url": "https://fernandofatech.github.io/uv5r-mini-hacked/"
+      "url": "https://mini.moretes.com/"
     },
     {
       "name": "UV-32 WaveX Hacked Edition",
-      "url": "https://fernandofatech.github.io/wavex-uv32-hacked/"
+      "url": "https://uv32.moretes.com/"
     },
     {
       "name": "ESP32 MMDVM Hotspot CE",

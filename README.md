@@ -3,7 +3,7 @@
 Hub dos projetos de rádio abertos de Fernando Moretes, PU2TQF: firmwares para rádios portáteis, hotspots de voz
 digital e sites de radioescuta. Em português, inglês e espanhol.
 
-Publicado em <https://fernandofatech.github.io/>.
+Publicado em <https://firmware.moretes.com/>.
 
 *English: hub of the open radio projects by Fernando Moretes, PU2TQF (handheld radio firmware, digital voice
 hotspots and radio listening sites), in Portuguese, English and Spanish.*

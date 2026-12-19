@@ -18,7 +18,7 @@
             "es": "Firmware abierto para el Baofeng UV-5R Mini: pantallas nuevas, teclas sin la F, menú numerado e instalación desde el navegador. Transmite solo en las bandas de radioaficionado de Brasil."
           },
           "links": [
-            ["site", "https://fernandofatech.github.io/uv5r-mini-hacked/"],
+            ["site", "https://mini.moretes.com/"],
             ["releases", "https://github.com/fernandofatech/uv5r-mini-hacked/releases"],
             ["codigo", "https://github.com/fernandofatech/uv5r-mini-hacked"]
           ]
@@ -34,7 +34,7 @@
             "es": "WaveX para el Baofeng UV-32, edición brasileña: repetidoras con desplazamiento y tono automáticos, satélites, APRS e instalación desde el navegador. Transmite solo en las bandas de radioaficionado de Brasil."
           },
           "links": [
-            ["site", "https://fernandofatech.github.io/wavex-uv32-hacked/"],
+            ["site", "https://uv32.moretes.com/"],
             ["releases", "https://github.com/fernandofatech/wavex-uv32-hacked/releases"],
             ["codigo", "https://github.com/fernandofatech/wavex-uv32-hacked"]
           ]
