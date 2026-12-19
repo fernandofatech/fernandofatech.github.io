@@ -1,0 +1,197 @@
+{
+  "_sobre": "Lista dos projetos do hub. tools/montar_paginas.py escreve src/index.md, src/en/index.md e src/es/index.md a partir daqui. status: teste, testado, ativo, noar, arquivo. links: site, docs, releases, codigo, base.",
+  "secoes": [
+    {
+      "id": "firmwares",
+      "kicker": {"pt": "Firmwares de rádio", "en": "Radio firmware", "es": "Firmware de radio"},
+      "titulo": {"pt": "Rádios portáteis com cara nova", "en": "Handheld radios, made new", "es": "Radios portátiles renovados"},
+      "texto": {"pt": "Firmwares abertos para rádios baratos, com manual, instalação pelo navegador e backup antes de gravar.", "en": "Open firmware for affordable radios, with a manual, a browser installer and a backup before every flash.", "es": "Firmware abierto para radios económicos, con manual, instalación desde el navegador y copia de seguridad antes de grabar."},
+      "projetos": [
+        {
+          "nome": "UV-5R Mini Hacked Edition",
+          "img": "mini",
+          "alt": {"pt": "O UV-5R Mini em 3D com a tela da Hacked Edition acesa.", "en": "The UV-5R Mini in 3D with the Hacked Edition screen lit.", "es": "El UV-5R Mini en 3D con la pantalla de la Hacked Edition encendida."},
+          "status": "teste",
+          "desc": {
+            "pt": "Firmware aberto em português para o Baofeng UV-5R Mini: telas novas, teclas sem a F, menu numerado e instalação pelo navegador. Transmite só nas faixas de radioamador do Brasil.",
+            "en": "Open firmware for the Baofeng UV-5R Mini: new screens, no F key, a numbered menu and a browser installer. It transmits only on the Brazilian amateur bands.",
+            "es": "Firmware abierto para el Baofeng UV-5R Mini: pantallas nuevas, teclas sin la F, menú numerado e instalación desde el navegador. Transmite solo en las bandas de radioaficionado de Brasil."
+          },
+          "links": [
+            ["site", "https://fernandofatech.github.io/uv5r-mini-hacked/"],
+            ["releases", "https://github.com/fernandofatech/uv5r-mini-hacked/releases"],
+            ["codigo", "https://github.com/fernandofatech/uv5r-mini-hacked"]
+          ]
+        },
+        {
+          "nome": "UV-32 WaveX Hacked Edition",
+          "img": "uv32",
+          "alt": {"pt": "O UV-32 em 3D com a tela da Hacked Edition acesa.", "en": "The UV-32 in 3D with the Hacked Edition screen lit.", "es": "El UV-32 en 3D con la pantalla de la Hacked Edition encendida."},
+          "status": "testado",
+          "desc": {
+            "pt": "O WaveX em português para o Baofeng UV-32: repetidoras com deslocamento e tom automáticos, satélites, APRS e instalação pelo navegador. Transmite só nas faixas de radioamador do Brasil.",
+            "en": "WaveX for the Baofeng UV-32, Brazilian edition: repeater offset and tone set for you, satellites, APRS and a browser installer. It transmits only on the Brazilian amateur bands.",
+            "es": "WaveX para el Baofeng UV-32, edición brasileña: repetidoras con desplazamiento y tono automáticos, satélites, APRS e instalación desde el navegador. Transmite solo en las bandas de radioaficionado de Brasil."
+          },
+          "links": [
+            ["site", "https://fernandofatech.github.io/wavex-uv32-hacked/"],
+            ["releases", "https://github.com/fernandofatech/wavex-uv32-hacked/releases"],
+            ["codigo", "https://github.com/fernandofatech/wavex-uv32-hacked"]
+          ]
+        },
+        {
+          "nome": "QRV Radio (DM-1701)",
+          "img": "qrvradio",
+          "alt": {"pt": "Página inicial do QRV Radio com o simulador da tela do rádio.", "en": "QRV Radio home page with the radio screen simulator.", "es": "Página de inicio del QRV Radio con el simulador de la pantalla del radio."},
+          "status": "ativo",
+          "desc": {
+            "pt": "Edição comunitária do RadioFoundry para o Baofeng DM-1701 e o Retevis RT84: M17, DMR, Fusion, P25, NXDN e FM, avisos de voz em português, varredura de todas as zonas e um analisador de sinal.",
+            "en": "Community edition of RadioFoundry for the Baofeng DM-1701 and Retevis RT84: M17, DMR, Fusion, P25, NXDN and FM, voice prompts, scanning across every zone and a signal analyzer.",
+            "es": "Edición comunitaria de RadioFoundry para el Baofeng DM-1701 y el Retevis RT84: M17, DMR, Fusion, P25, NXDN y FM, avisos de voz, búsqueda en todas las zonas y un analizador de señal."
+          },
+          "links": [
+            ["site", "https://qrv-radio.moretes.com/"],
+            ["releases", "https://github.com/fernandofatech/qrv-radio/releases"],
+            ["codigo", "https://github.com/fernandofatech/qrv-radio"],
+            ["base", "https://radiofoundry.org"]
+          ]
+        },
+        {
+          "nome": "ATS-Mini, edição PU2QTF",
+          "img": "ats",
+          "pixel": true,
+          "alt": {"pt": "Tela do receptor ATS-Mini identificando um beacon NCDXF em 20 metros.", "en": "ATS-Mini receiver screen identifying an NCDXF beacon on 20 meters.", "es": "Pantalla del receptor ATS-Mini identificando una baliza NCDXF en 20 metros."},
+          "status": "ativo",
+          "desc": {
+            "pt": "Firmware para o receptor ATS-Mini (ESP32-S3 com SI4732), sobre o oficial: abertura em CW na tela, beacons NCDXF identificados ao vivo, programação EiBi e uma ferramenta de controle pelo USB.",
+            "en": "Firmware for the ATS-Mini receiver (ESP32-S3 with SI4732), built on the official one: a CW intro on screen, live NCDXF beacon names, EiBi schedules and a USB control tool.",
+            "es": "Firmware para el receptor ATS-Mini (ESP32-S3 con SI4732), sobre el oficial: apertura en CW en pantalla, balizas NCDXF identificadas en vivo, programación EiBi y una herramienta de control por USB."
+          },
+          "links": [
+            ["releases", "https://github.com/fernandofatech/ats-mini-pu2qtf/releases"],
+            ["codigo", "https://github.com/fernandofatech/ats-mini-pu2qtf"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotspots",
+      "kicker": {"pt": "Hotspots de voz digital", "en": "Digital voice hotspots", "es": "Hotspots de voz digital"},
+      "titulo": {"pt": "O seu rádio em todas as redes digitais", "en": "Your radio on every digital network", "es": "Su radio en todas las redes digitales"},
+      "texto": {"pt": "DMR, Fusion, D-Star, P25, NXDN e M17 num aparelho de bolso ou num Raspberry Pi, com painel web em vários idiomas.", "en": "DMR, Fusion, D-Star, P25, NXDN and M17 on a pocket device or a Raspberry Pi, with a web panel in several languages.", "es": "DMR, Fusion, D-Star, P25, NXDN y M17 en un equipo de bolsillo o en una Raspberry Pi, con panel web en varios idiomas."},
+      "projetos": [
+        {
+          "nome": "ESP32 MMDVM Hotspot CE",
+          "img": "hotspot",
+          "alt": {"pt": "Página do ESP32 MMDVM Hotspot CE com o aparelho e a tela de exemplo.", "en": "ESP32 MMDVM Hotspot CE page with the device and a sample screen.", "es": "Página del ESP32 MMDVM Hotspot CE con el equipo y una pantalla de ejemplo."},
+          "status": "ativo",
+          "desc": {
+            "pt": "Hotspot de bolso num ESP32-S3 com tela e um botão: DMR, YSF, D-Star, P25, NXDN e M17, todas as redes Homebrew, perfis e instalação pelo navegador.",
+            "en": "A pocket hotspot on an ESP32-S3 with a screen and one knob: DMR, YSF, D-Star, P25, NXDN and M17, every Homebrew network, profiles and a browser installer.",
+            "es": "Hotspot de bolsillo en un ESP32-S3 con pantalla y una perilla: DMR, YSF, D-Star, P25, NXDN y M17, todas las redes Homebrew, perfiles e instalación desde el navegador."
+          },
+          "links": [
+            ["site", "https://hotspot.moretes.com"],
+            ["releases", "https://github.com/fernandofatech/esp32-mmdvm-hotspot-ce/releases"],
+            ["codigo", "https://github.com/fernandofatech/esp32-mmdvm-hotspot-ce"]
+          ]
+        },
+        {
+          "nome": "QRV Hotspot",
+          "img": "qrvhotspot",
+          "alt": {"pt": "Painel web do QRV Hotspot, com o visor do rádio, os últimos ouvidos e o mapa.", "en": "QRV Hotspot web panel with the radio display, last heard list and map.", "es": "Panel web del QRV Hotspot, con el visor del radio, los últimos escuchados y el mapa."},
+          "status": "ativo",
+          "desc": {
+            "pt": "Hotspot aberto para Raspberry Pi com modem MMDVM: DMR, D-Star, Fusion, P25, NXDN e M17, e um painel web que funciona como um rádio. Instala ao lado do Pi-Star ou do WPSD.",
+            "en": "An open hotspot for the Raspberry Pi with an MMDVM modem: DMR, D-Star, Fusion, P25, NXDN and M17, with a web panel that works like a radio. It installs next to Pi-Star or WPSD.",
+            "es": "Hotspot abierto para Raspberry Pi con módem MMDVM: DMR, D-Star, Fusion, P25, NXDN y M17, y un panel web que funciona como un radio. Se instala junto a Pi-Star o WPSD."
+          },
+          "links": [
+            ["site", "https://hotspot.moretes.com/qrv"],
+            ["docs", "https://fernandofatech.github.io/qrv-hotspot/"],
+            ["releases", "https://github.com/fernandofatech/qrv-hotspot/releases"],
+            ["codigo", "https://github.com/fernandofatech/qrv-hotspot"]
+          ]
+        },
+        {
+          "nome": {"pt": "Firmware de fábrica do hotspot ESP32-S3 com tela TFT", "en": "Factory firmware for the ESP32-S3 TFT hotspot", "es": "Firmware de fábrica del hotspot ESP32-S3 con pantalla TFT"},
+          "status": "arquivo",
+          "desc": {
+            "pt": "Cópia completa da flash de fábrica de um hotspot MMDVM ESP32-S3 com tela de 1,9 polegada, para reviver um aparelho igual que travou depois de uma atualização.",
+            "en": "A full copy of the factory flash of an MMDVM ESP32-S3 hotspot with a 1.9 inch screen, to revive an identical device that got stuck after an update.",
+            "es": "Copia completa de la flash de fábrica de un hotspot MMDVM ESP32-S3 con pantalla de 1,9 pulgadas, para revivir un equipo igual que quedó trabado después de una actualización."
+          },
+          "links": [
+            ["releases", "https://github.com/fernandofatech/esp32-mmdvm-tft-firmware-fabrica/releases"],
+            ["codigo", "https://github.com/fernandofatech/esp32-mmdvm-tft-firmware-fabrica"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escuta",
+      "kicker": {"pt": "Escuta e dados", "en": "Listening and data", "es": "Escucha y datos"},
+      "titulo": {"pt": "Rádio para ouvir, medir e colecionar", "en": "Radio to listen to, measure and collect", "es": "Radio para escuchar, medir y coleccionar"},
+      "texto": {"pt": "Sites abertos, sem cadastro e sem rastreadores.", "en": "Open sites, no sign-up and no trackers.", "es": "Sitios abiertos, sin registro y sin rastreadores."},
+      "projetos": [
+        {
+          "nome": "Atalaia",
+          "img": "atalaia",
+          "alt": {"pt": "Página do Atalaia com o resumo da última sondagem.", "en": "Atalaia page with the summary of the latest sounding.", "es": "Página del Atalaia con el resumen del último sondeo."},
+          "status": "noar",
+          "desc": {
+            "pt": "Sondagens de balão meteorológico recebidas por uma estação de radioamador: perfil da atmosfera, índices de tempestade, replay dos voos e dados abertos.",
+            "en": "Weather balloon soundings received by an amateur radio station: the atmosphere profile, storm indices, flight replays and open data.",
+            "es": "Sondeos de globos meteorológicos recibidos por una estación de radioaficionado: perfil de la atmósfera, índices de tormenta, repetición de los vuelos y datos abiertos."
+          },
+          "links": [
+            ["site", "https://atalaia.moretes.com"],
+            ["codigo", "https://github.com/fernandofatech/atalaia"]
+          ]
+        },
+        {
+          "nome": "Escuta Aberta",
+          "img": "escuta",
+          "alt": {"pt": "Página inicial da Escuta Aberta com as condições de propagação.", "en": "Escuta Aberta home page with propagation conditions.", "es": "Página de inicio de Escuta Aberta con las condiciones de propagación."},
+          "status": "noar",
+          "desc": {
+            "pt": "Laboratório aberto de radioescuta: receptores abertos na internet, propagação, satélites e guias para começar, sem fins comerciais.",
+            "en": "An open radio listening lab: open web receivers, propagation, satellites and getting-started guides, non-commercial.",
+            "es": "Laboratorio abierto de radioescucha: receptores abiertos en internet, propagación, satélites y guías para empezar, sin fines comerciales."
+          },
+          "links": [["site", "https://escuta.moretes.com"]]
+        },
+        {
+          "nome": "Radiolab",
+          "img": "radiolab",
+          "alt": {"pt": "Página do Radiolab com os números da estação.", "en": "Radiolab page with the station numbers.", "es": "Página del Radiolab con los números de la estación."},
+          "status": "noar",
+          "desc": {
+            "pt": "Os números da estação: cascatas reais, quem ouve um sinal de 5 W em 10 metros, contatos feitos e propagação.",
+            "en": "The station in numbers: real waterfalls, who hears a 5 W signal on 10 meters, contacts made and propagation.",
+            "es": "La estación en números: cascadas reales, quién escucha una señal de 5 W en 10 metros, contactos hechos y propagación."
+          },
+          "links": [["site", "https://radiolab.moretes.com"]]
+        },
+        {
+          "nome": {"pt": "Galeria QSL", "en": "QSL gallery", "es": "Galería QSL"},
+          "img": "qsl",
+          "alt": {"pt": "Galeria de cartões QSL com os postais mais recentes.", "en": "QSL card gallery with the latest postcards.", "es": "Galería de tarjetas QSL con las postales más recientes."},
+          "status": "noar",
+          "desc": {
+            "pt": "Um postal retrô diferente para cada contato, com foto real do Brasil. Procure pelo seu indicativo e baixe o seu.",
+            "en": "A different retro postcard for every contact, with a real photo of Brazil. Search for your callsign and download yours.",
+            "es": "Una postal retro diferente para cada contacto, con foto real de Brasil. Busque su indicativo y descargue la suya."
+          },
+          "links": [["site", "https://qsl.moretes.com"]]
+        }
+      ]
+    }
+  ],
+  "autor": [
+    {"nome": "fernando.moretes.com", "url": "https://fernando.moretes.com", "desc": {"pt": "Site pessoal e blog.", "en": "Personal site and blog.", "es": "Sitio personal y blog."}},
+    {"nome": "QRZ: PU2TQF", "url": "https://www.qrz.com/db/PU2TQF", "desc": {"pt": "Perfil de radioamador.", "en": "Amateur radio profile.", "es": "Perfil de radioaficionado."}},
+    {"nome": "GitHub", "url": "https://github.com/fernandofatech", "desc": {"pt": "Código dos projetos públicos.", "en": "Source code of the public projects.", "es": "Código de los proyectos públicos."}},
+    {"nome": "LinkedIn", "url": "https://www.linkedin.com/in/fernando-francisco-azevedo/", "desc": {"pt": "Perfil profissional.", "en": "Professional profile.", "es": "Perfil profesional."}}
+  ]
+}

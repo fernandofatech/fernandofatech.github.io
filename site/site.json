@@ -1,0 +1,123 @@
+{
+  "name": "Rádio PU2TQF",
+  "short": "PU2TQF Projetos",
+  "home_label": "Página inicial dos projetos de rádio de PU2TQF",
+  "description": "Firmwares abertos para rádios portáteis, hotspots digitais e sites de radioescuta de Fernando Moretes, PU2TQF. Tudo grátis, aberto e em português, inglês e espanhol.",
+  "url": "https://fernandofatech.github.io/",
+  "repo": "fernandofatech/fernandofatech.github.io",
+  "accent": "#4da3ff",
+  "accent2": "#8b5cf6",
+  "accent_light": "#1a64c8",
+  "theme_color": "#07090d",
+  "year": "2026",
+  "author": "Fernando Moretes",
+  "credit": "Projetos de Fernando Moretes, PU2TQF. Cada projeto tem a sua licença e os seus créditos no próprio repositório. Sem relação com os fabricantes dos rádios.",
+  "footer_note": "Gravar firmware é por sua conta e risco: faça sempre o backup do rádio antes. Para transmitir nas faixas de radioamador você precisa de licença.",
+  "cta_href": "index.html#firmwares",
+  "cta_label": "Projetos",
+  "cta_icon": "radio",
+  "nav": [
+    {
+      "key": "inicio",
+      "label": "Início",
+      "href": "index.html"
+    },
+    {
+      "key": "firmwares",
+      "label": "Firmwares",
+      "href": "index.html#firmwares"
+    },
+    {
+      "key": "hotspots",
+      "label": "Hotspots",
+      "href": "index.html#hotspots"
+    },
+    {
+      "key": "escuta",
+      "label": "Escuta e dados",
+      "href": "index.html#escuta"
+    },
+    {
+      "key": "autor",
+      "label": "Autor",
+      "href": "index.html#autor"
+    }
+  ],
+  "projects": [
+    {
+      "name": "UV-5R Mini Hacked Edition",
+      "url": "https://fernandofatech.github.io/uv5r-mini-hacked/"
+    },
+    {
+      "name": "UV-32 WaveX Hacked Edition",
+      "url": "https://fernandofatech.github.io/wavex-uv32-hacked/"
+    },
+    {
+      "name": "ESP32 MMDVM Hotspot CE",
+      "url": "https://hotspot.moretes.com"
+    },
+    {
+      "name": "QRV Hotspot",
+      "url": "https://hotspot.moretes.com/qrv"
+    },
+    {
+      "name": "QRV Radio (DM-1701)",
+      "url": "https://qrv-radio.moretes.com/"
+    },
+    {
+      "name": "Atalaia",
+      "url": "https://atalaia.moretes.com"
+    }
+  ],
+  "social": [
+    {
+      "name": "fernando.moretes.com",
+      "url": "https://fernando.moretes.com"
+    },
+    {
+      "name": "QRZ: PU2TQF",
+      "url": "https://www.qrz.com/db/PU2TQF"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/fernandofatech"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/fernando-francisco-azevedo/"
+    }
+  ],
+  "banner_alt": {},
+  "i18n": {
+    "en": {
+      "name": "PU2TQF Radio",
+      "home_label": "PU2TQF radio projects home page",
+      "description": "Open firmware for handheld radios, digital voice hotspots and radio listening sites by Fernando Moretes, PU2TQF. Free, open and in Portuguese, English and Spanish.",
+      "credit": "Projects by Fernando Moretes, PU2TQF. Each project carries its own license and credits in its repository. Not affiliated with the radio manufacturers.",
+      "footer_note": "Flashing firmware is at your own risk: always back up the radio first. You need an amateur radio license to transmit on the ham bands.",
+      "cta_label": "Projects",
+      "nav_labels": {
+        "inicio": "Home",
+        "firmwares": "Firmware",
+        "hotspots": "Hotspots",
+        "escuta": "Listening and data",
+        "autor": "Author"
+      }
+    },
+    "es": {
+      "name": "Radio PU2TQF",
+      "home_label": "Página de inicio de los proyectos de radio de PU2TQF",
+      "description": "Firmware abierto para radios portátiles, hotspots digitales y sitios de radioescucha de Fernando Moretes, PU2TQF. Todo gratis, abierto y en portugués, inglés y español.",
+      "credit": "Proyectos de Fernando Moretes, PU2TQF. Cada proyecto tiene su licencia y sus créditos en el propio repositorio. Sin relación con los fabricantes de los radios.",
+      "footer_note": "Grabar firmware es bajo su propio riesgo: haga siempre la copia de seguridad del radio antes. Para transmitir en las bandas de radioaficionado necesita licencia.",
+      "cta_label": "Proyectos",
+      "nav_labels": {
+        "inicio": "Inicio",
+        "firmwares": "Firmware",
+        "hotspots": "Hotspots",
+        "escuta": "Escucha y datos",
+        "autor": "Autor"
+      }
+    }
+  }
+}

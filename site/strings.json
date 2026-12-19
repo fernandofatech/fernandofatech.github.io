@@ -1,0 +1,300 @@
+{
+  "_sobre": "Textos da interface nos três idiomas. 'ui' vai para o HTML gerado pelo gen.py; 'js' vai para window.HX_T de cada página (os de 'mini.' e 'uv32.' só nas páginas de instalação). {0}, {1}... são trocados pelos valores. 'erros' traduz as mensagens que o código de protocolo devolve em português, sem mexer nele. O mesmo arquivo nos dois sites.",
+  "langs": {
+    "pt": {
+      "nome": "Português",
+      "html": "pt-BR",
+      "og": "pt_BR",
+      "num": "pt-BR"
+    },
+    "en": {
+      "nome": "English",
+      "html": "en",
+      "og": "en_US",
+      "num": "en-US"
+    },
+    "es": {
+      "nome": "Español",
+      "html": "es",
+      "og": "es_LA",
+      "num": "es-419"
+    }
+  },
+  "ui": {
+    "skip": {
+      "pt": "Pular para o conteúdo",
+      "en": "Skip to content",
+      "es": "Saltar al contenido"
+    },
+    "nav_main": {
+      "pt": "Principal",
+      "en": "Main",
+      "es": "Principal"
+    },
+    "search_aria": {
+      "pt": "Buscar no site (atalho: barra ou Ctrl K)",
+      "en": "Search the site (shortcut: slash or Ctrl K)",
+      "es": "Buscar en el sitio (atajo: barra o Ctrl K)"
+    },
+    "search": {
+      "pt": "Buscar",
+      "en": "Search",
+      "es": "Buscar"
+    },
+    "theme_aria": {
+      "pt": "Alternar tema claro e escuro",
+      "en": "Switch between light and dark theme",
+      "es": "Cambiar entre tema claro y oscuro"
+    },
+    "theme_title": {
+      "pt": "Tema claro ou escuro",
+      "en": "Light or dark theme",
+      "es": "Tema claro u oscuro"
+    },
+    "install": {
+      "pt": "Instalar",
+      "en": "Install",
+      "es": "Instalar"
+    },
+    "menu_open": {
+      "pt": "Abrir o menu",
+      "en": "Open the menu",
+      "es": "Abrir el menú"
+    },
+    "lang": {
+      "pt": "Idioma",
+      "en": "Language",
+      "es": "Idioma"
+    },
+    "lang_aria": {
+      "pt": "Idioma do site: português",
+      "en": "Site language: English",
+      "es": "Idioma del sitio: español"
+    },
+    "code_gh": {
+      "pt": "Código no GitHub",
+      "en": "Source code on GitHub",
+      "es": "Código en GitHub"
+    },
+    "this_site": {
+      "pt": "Este site",
+      "en": "This site",
+      "es": "Este sitio"
+    },
+    "other_projects": {
+      "pt": "Outros projetos",
+      "en": "Other projects",
+      "es": "Otros proyectos"
+    },
+    "report": {
+      "pt": "Relatar um problema",
+      "en": "Report a problem",
+      "es": "Reportar un problema"
+    },
+    "networks": {
+      "pt": "Redes",
+      "en": "Links",
+      "es": "Redes"
+    },
+    "author": {
+      "pt": "Autor",
+      "en": "Author",
+      "es": "Autor"
+    },
+    "foot_base": {
+      "pt": "Projeto aberto e sem fins comerciais. Feito sem rastreadores e sem cookies.",
+      "en": "Open, non-commercial project. No trackers and no cookies.",
+      "es": "Proyecto abierto y sin fines comerciales. Sin rastreadores y sin cookies."
+    },
+    "search_dialog": {
+      "pt": "Busca",
+      "en": "Search",
+      "es": "Búsqueda"
+    },
+    "search_ph": {
+      "pt": "Buscar no site (firmware, hotspot, rádio...)",
+      "en": "Search the site (firmware, hotspot, radio...)",
+      "es": "Buscar en el sitio (firmware, hotspot, radio...)"
+    },
+    "search_term": {
+      "pt": "Termo da busca",
+      "en": "Search term",
+      "es": "Término de búsqueda"
+    },
+    "hint_pick": {
+      "pt": "escolhem",
+      "en": "select",
+      "es": "eligen"
+    },
+    "hint_open": {
+      "pt": "abre",
+      "en": "opens",
+      "es": "abre"
+    },
+    "hint_close": {
+      "pt": "fecha",
+      "en": "closes",
+      "es": "cierra"
+    },
+    "anchor": {
+      "pt": "Link para esta seção",
+      "en": "Link to this section",
+      "es": "Enlace a esta sección"
+    },
+    "manual_sections": {
+      "pt": "Seções do manual",
+      "en": "Manual sections",
+      "es": "Secciones del manual"
+    },
+    "prevnext": {
+      "pt": "Página anterior e próxima",
+      "en": "Previous and next page",
+      "es": "Página anterior y siguiente"
+    },
+    "prev": {
+      "pt": "Anterior",
+      "en": "Previous",
+      "es": "Anterior"
+    },
+    "next": {
+      "pt": "Próxima",
+      "en": "Next",
+      "es": "Siguiente"
+    },
+    "crumbs": {
+      "pt": "Você está em",
+      "en": "You are here",
+      "es": "Usted está en"
+    },
+    "manual": {
+      "pt": "Manual",
+      "en": "Manual",
+      "es": "Manual"
+    },
+    "on_page": {
+      "pt": "Nesta página",
+      "en": "On this page",
+      "es": "En esta página"
+    },
+    "to_top": {
+      "pt": "Voltar ao topo",
+      "en": "Back to top",
+      "es": "Volver arriba"
+    },
+    "c_AVISO": {
+      "pt": "Atenção",
+      "en": "Warning",
+      "es": "Atención"
+    },
+    "c_PERIGO": {
+      "pt": "Perigo",
+      "en": "Danger",
+      "es": "Peligro"
+    },
+    "c_DICA": {
+      "pt": "Dica",
+      "en": "Tip",
+      "es": "Consejo"
+    },
+    "c_NOTA": {
+      "pt": "Nota",
+      "en": "Note",
+      "es": "Nota"
+    },
+    "c_TESTE": {
+      "pt": "Em teste",
+      "en": "In testing",
+      "es": "En prueba"
+    },
+    "untranslated": {
+      "pt": "",
+      "en": "This page has not been translated yet. The Portuguese text is shown below.",
+      "es": "Esta página todavía no está traducida. Abajo se muestra el texto en portugués."
+    }
+  },
+  "js": {
+    "search_fail": {
+      "pt": "Não deu para carregar o índice da busca.",
+      "en": "Could not load the search index.",
+      "es": "No se pudo cargar el índice de búsqueda."
+    },
+    "search_none": {
+      "pt": "Nada encontrado. Tente outra palavra (por exemplo: varredura, VOX, backup).",
+      "en": "Nothing found. Try another word (for example: scan, VOX, backup).",
+      "es": "No se encontró nada. Pruebe otra palabra (por ejemplo: escaneo, VOX, respaldo)."
+    },
+    "copy": {
+      "pt": "Copiar",
+      "en": "Copy",
+      "es": "Copiar"
+    },
+    "copied": {
+      "pt": "Copiado",
+      "en": "Copied",
+      "es": "Copiado"
+    },
+    "copy_aria": {
+      "pt": "Copiar o código",
+      "en": "Copy the code",
+      "es": "Copiar el código"
+    },
+    "steps": {
+      "pt": "Passos da instalação",
+      "en": "Installation steps",
+      "es": "Pasos de la instalación"
+    },
+    "step": {
+      "pt": "Passo {0}",
+      "en": "Step {0}",
+      "es": "Paso {0}"
+    },
+    "browser_ok": {
+      "pt": "<b>Navegador pronto.</b> Este navegador tem Web Serial: dá para fazer tudo por aqui, com o cabo.",
+      "en": "<b>Browser ready.</b> This browser has Web Serial: you can do everything from here, with the cable.",
+      "es": "<b>Navegador listo.</b> Este navegador tiene Web Serial: puede hacer todo desde aquí, con el cable."
+    },
+    "browser_mobile": {
+      "pt": "<b>Celular não grava rádio.</b> Abra esta página no Chrome ou no Edge de um computador. Aqui você pode ler o passo a passo.",
+      "en": "<b>A phone cannot program the radio.</b> Open this page in Chrome or Edge on a computer. Here you can read the steps.",
+      "es": "<b>Un celular no puede programar el radio.</b> Abra esta página en Chrome o Edge en una computadora. Aquí puede leer los pasos."
+    },
+    "watch": {
+      "pt": "Assistir: {0}",
+      "en": "Watch: {0}",
+      "es": "Ver: {0}"
+    },
+    "chapters": {
+      "pt": "Capítulos",
+      "en": "Chapters",
+      "es": "Capítulos"
+    },
+    "sub_note": {
+      "pt": "",
+      "en": "Narration in Portuguese, English subtitles.",
+      "es": "Narración en portugués, subtítulos en español."
+    },
+    "close": {
+      "pt": "Fechar",
+      "en": "Close",
+      "es": "Cerrar"
+    }
+  },
+  "sugestao": {
+    "pt": {
+      "txt": "Esta página também está em português.",
+      "ir": "Ver em português",
+      "nao": "Não, obrigado"
+    },
+    "en": {
+      "txt": "This page is also available in English.",
+      "ir": "Read in English",
+      "nao": "No, thanks"
+    },
+    "es": {
+      "txt": "Esta página también está disponible en español.",
+      "ir": "Ver en español",
+      "nao": "No, gracias"
+    }
+  },
+  "erros": []
+}
