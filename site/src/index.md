@@ -36,9 +36,9 @@ head: <link rel="stylesheet" href="css/hub.css">
 <span class="selo-faixa" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
 <div>
 <h2>Só transmite onde o radioamador pode</h2>
-<p><strong>Os firmwares da Hacked Edition travam o PTT nas faixas de radioamador do Brasil</strong> (144 a 148 e 430 a 440 MHz). Fora delas o rádio só escuta, e não existe ajuste que mude isso.</p>
-<div class="faixas-tx"><span>144-148 MHz</span><span>430-440 MHz</span></div>
-<ul><li>Para transmitir você precisa do certificado e do indicativo da Anatel.</li><li>Pedidos para liberar outras faixas ficam fora dos projetos.</li></ul>
+<p><strong>Os firmwares da Hacked Edition travam o PTT em faixas de radioamador.</strong> De fábrica a região é o Brasil (144 a 148 e 430 a 440 MHz). Desde a Mini 0.6 e a UV-32 hx3, um ajuste de <strong>região de radioamador</strong> troca a tabela (UIT R1, R2 ou R3), com aviso para confirmar. Toda região é só radioamador: fora das faixas o rádio só escuta, e não existe ajuste que mude isso.</p>
+<div class="faixas-tx"><span>144-148 MHz</span><span>430-440 MHz</span><span class="rx">BR · R1 · R2 · R3</span></div>
+<ul><li>Opere só dentro da sua licença. No Brasil, isso é o certificado e o indicativo da Anatel.</li><li>Pedidos para liberar outras faixas ficam fora dos projetos.</li></ul>
 </div>
 </div>
 </section>

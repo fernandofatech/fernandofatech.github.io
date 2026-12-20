@@ -36,9 +36,9 @@ head: <link rel="stylesheet" href="css/hub.css">
 <span class="selo-faixa" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
 <div>
 <h2>Transmits only where hams may</h2>
-<p><strong>The Hacked Edition firmware locks PTT to the Brazilian amateur bands</strong> (144 to 148 and 430 to 440 MHz). Outside them the radio only listens, and no setting changes that.</p>
-<div class="faixas-tx"><span>144-148 MHz</span><span>430-440 MHz</span></div>
-<ul><li>You need an amateur radio license and callsign to transmit.</li><li>Requests to unlock other bands are out of scope.</li></ul>
+<p><strong>The Hacked Edition firmware locks PTT to amateur bands.</strong> From the factory the region is Brazil (144 to 148 and 430 to 440 MHz). Since Mini 0.6 and UV-32 hx3, an <strong>amateur region</strong> setting switches the table (ITU R1, R2 or R3), with a warning to confirm. Every region is amateur only: outside the bands the radio only listens, and no setting changes that.</p>
+<div class="faixas-tx"><span>144-148 MHz</span><span>430-440 MHz</span><span class="rx">BR · R1 · R2 · R3</span></div>
+<ul><li>Operate only within your licence; you need an amateur radio licence and callsign to transmit.</li><li>Requests to unlock other bands are out of scope.</li></ul>
 </div>
 </div>
 </section>

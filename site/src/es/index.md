@@ -36,9 +36,9 @@ head: <link rel="stylesheet" href="css/hub.css">
 <span class="selo-faixa" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
 <div>
 <h2>Solo transmite donde el radioaficionado puede</h2>
-<p><strong>El firmware Hacked Edition limita el PTT a las bandas de radioaficionado de Brasil</strong> (144 a 148 y 430 a 440 MHz). Fuera de ellas el radio solo escucha, y ningún ajuste lo cambia.</p>
-<div class="faixas-tx"><span>144-148 MHz</span><span>430-440 MHz</span></div>
-<ul><li>Para transmitir necesita la licencia y el indicativo de radioaficionado.</li><li>Los pedidos para liberar otras bandas quedan fuera de los proyectos.</li></ul>
+<p><strong>El firmware Hacked Edition limita el PTT a bandas de radioaficionado.</strong> De fábrica la región es Brasil (144 a 148 y 430 a 440 MHz). Desde la Mini 0.6 y la UV-32 hx3, un ajuste de <strong>región de radioaficionado</strong> cambia la tabla (UIT R1, R2 o R3), con un aviso para confirmar. Toda región es solo de radioaficionado: fuera de las bandas el radio solo escucha, y ningún ajuste lo cambia.</p>
+<div class="faixas-tx"><span>144-148 MHz</span><span>430-440 MHz</span><span class="rx">BR · R1 · R2 · R3</span></div>
+<ul><li>Opere solo dentro de su licencia; para transmitir necesita la licencia y el indicativo de radioaficionado.</li><li>Los pedidos para liberar otras bandas quedan fuera de los proyectos.</li></ul>
 </div>
 </div>
 </section>
