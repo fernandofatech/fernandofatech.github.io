@@ -13,9 +13,9 @@
           "alt": {"pt": "O UV-5R Mini em 3D com a tela da Hacked Edition acesa.", "en": "The UV-5R Mini in 3D with the Hacked Edition screen lit.", "es": "El UV-5R Mini en 3D con la pantalla de la Hacked Edition encendida."},
           "status": "testado",
           "desc": {
-            "pt": "Firmware aberto em português para o Baofeng UV-5R Mini: telas novas, teclas sem a F, menu numerado e instalação pelo navegador. Transmite só nas faixas de radioamador do Brasil.",
-            "en": "Open firmware for the Baofeng UV-5R Mini: new screens, no F key, a numbered menu and a browser installer. It transmits only on the Brazilian amateur bands.",
-            "es": "Firmware abierto para el Baofeng UV-5R Mini: pantallas nuevas, teclas sin la F, menú numerado e instalación desde el navegador. Transmite solo en las bandas de radioaficionado de Brasil."
+            "pt": "Firmware aberto em português para o Baofeng UV-5R Mini: telas novas, teclas sem a F, menu numerado e instalação pelo navegador. Transmite só nas faixas de radioamador, com a região escolhida no menu (Brasil de fábrica).",
+            "en": "Open firmware for the Baofeng UV-5R Mini: new screens, no F key, a numbered menu and a browser installer. It transmits only on amateur bands, for the region picked in the menu (Brazil by default).",
+            "es": "Firmware abierto para el Baofeng UV-5R Mini: pantallas nuevas, teclas sin la F, menú numerado e instalación desde el navegador. Transmite solo en las bandas de radioaficionado, según la región elegida en el menú (Brasil de fábrica)."
           },
           "links": [
             ["site", "https://mini.moretes.com/"],
@@ -29,9 +29,9 @@
           "alt": {"pt": "O UV-32 em 3D com a tela da Hacked Edition acesa.", "en": "The UV-32 in 3D with the Hacked Edition screen lit.", "es": "El UV-32 en 3D con la pantalla de la Hacked Edition encendida."},
           "status": "testado",
           "desc": {
-            "pt": "O WaveX em português para o Baofeng UV-32: repetidoras com deslocamento e tom automáticos, satélites, APRS e instalação pelo navegador. Transmite só nas faixas de radioamador do Brasil.",
-            "en": "WaveX for the Baofeng UV-32, Brazilian edition: repeater offset and tone set for you, satellites, APRS and a browser installer. It transmits only on the Brazilian amateur bands.",
-            "es": "WaveX para el Baofeng UV-32, edición brasileña: repetidoras con desplazamiento y tono automáticos, satélites, APRS e instalación desde el navegador. Transmite solo en las bandas de radioaficionado de Brasil."
+            "pt": "O WaveX em português para o Baofeng UV-32: repetidoras com deslocamento e tom automáticos, satélites, APRS e instalação pelo navegador. Transmite só nas faixas de radioamador, com a região escolhida no menu (Brasil de fábrica).",
+            "en": "WaveX for the Baofeng UV-32, Brazilian edition: repeater offset and tone set for you, satellites, APRS and a browser installer. It transmits only on amateur bands, for the region picked in the menu (Brazil by default).",
+            "es": "WaveX para el Baofeng UV-32, edición brasileña: repetidoras con desplazamiento y tono automáticos, satélites, APRS e instalación desde el navegador. Transmite solo en las bandas de radioaficionado, según la región elegida en el menú (Brasil de fábrica)."
           },
           "links": [
             ["site", "https://uv32.moretes.com/"],
