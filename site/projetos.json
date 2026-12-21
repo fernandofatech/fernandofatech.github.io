@@ -11,7 +11,7 @@
           "nome": "UV-5R Mini Hacked Edition",
           "img": "mini",
           "alt": {"pt": "O UV-5R Mini em 3D com a tela da Hacked Edition acesa.", "en": "The UV-5R Mini in 3D with the Hacked Edition screen lit.", "es": "El UV-5R Mini en 3D con la pantalla de la Hacked Edition encendida."},
-          "status": "teste",
+          "status": "testado",
           "desc": {
             "pt": "Firmware aberto em português para o Baofeng UV-5R Mini: telas novas, teclas sem a F, menu numerado e instalação pelo navegador. Transmite só nas faixas de radioamador do Brasil.",
             "en": "Open firmware for the Baofeng UV-5R Mini: new screens, no F key, a numbered menu and a browser installer. It transmits only on the Brazilian amateur bands.",
